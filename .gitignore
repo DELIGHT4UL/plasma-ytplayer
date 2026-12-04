@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.qmlls.ini
+.vscode/
+*.bak
+*.tmp
